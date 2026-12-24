@@ -1,0 +1,1 @@
+Bug reports and feedback: [ZHS Discord server](https://discord.gg/xfZhzvyCV2). ZZZ Hollow Simulator is an unofficial, fan-made companion app for Zenless Zone Zero. It is not affiliated with or endorsed by HoYoverse.
